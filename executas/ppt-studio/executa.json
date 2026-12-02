@@ -1,0 +1,9 @@
+{
+  "slug": "ppt-studio-converter",
+  "name": "Slide Studio PowerPoint Converter",
+  "version": "0.1.0",
+  "executa_type": "tool",
+  "description": "Convert legacy PowerPoint presentations with the local Office or LibreOffice installation.",
+  "tool_id": "tool-dev-ppt-studio",
+  "type": "python"
+}

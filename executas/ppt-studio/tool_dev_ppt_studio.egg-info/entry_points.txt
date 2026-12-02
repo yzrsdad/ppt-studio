@@ -1,0 +1,2 @@
+[console_scripts]
+tool-dev-ppt-studio = ppt_studio_plugin:main

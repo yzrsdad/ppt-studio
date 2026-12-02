@@ -1,0 +1,1146 @@
+{
+  "SF-004": {
+    "name": "编程教学课件",
+    "style": "黑板粉笔",
+    "use": "教学",
+    "industry": "教育",
+    "color": "深色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/01-teaching-programming-courseware/01__chalk.pptx",
+    "pages": 19,
+    "bg": "#1E2A26",
+    "ink": "#F1F3EE",
+    "accent": "#F5D67B",
+    "tint": "#1E2A26",
+    "cover": "#1E2A26",
+    "coverInk": "#F1F3EE",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [6.0, 2.5, 6.6, 2.0],
+        "size": 36,
+        "align": "left",
+        "color": "#F1F3EE"
+      },
+      "body": {
+        "box": [6.0, 4.6, 6.4, 0.7],
+        "size": 17,
+        "align": "left",
+        "color": "#A9B6AE"
+      },
+      "art": [
+        {
+          "type": "ellipse",
+          "x": 79.50019875049688,
+          "y": -16.0,
+          "w": 27.00006750016875,
+          "h": 48.00000000000001,
+          "color": "#F5D67B"
+        },
+        {
+          "type": "ellipse",
+          "x": 87.00021750054376,
+          "y": 29.333333333333332,
+          "w": 19.500048750121877,
+          "h": 34.66666666666667,
+          "color": "#8FD3C7"
+        },
+        {
+          "type": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 40.50010125025313,
+          "h": 100.0,
+          "color": "#F5D67B"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-004",
+    "preferredVisual": "cards"
+  },
+  "SF-007": {
+    "name": "游戏设计提案",
+    "style": "复古像素",
+    "use": "创意提案",
+    "industry": "游戏",
+    "color": "深色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/02-game-gdd-game-design-proposal/02__retropixel.pptx",
+    "pages": 19,
+    "bg": "#1B1B2F",
+    "ink": "#F4F4F8",
+    "accent": "#FF6B6B",
+    "tint": "#1B1B2F",
+    "cover": "#1B1B2F",
+    "coverInk": "#F4F4F8",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [0.9, 2.4, 10.6, 1.6],
+        "size": 44,
+        "align": "left",
+        "color": "#F4F4F8"
+      },
+      "body": {
+        "box": [0.9, 4.15, 10.0, 0.6],
+        "size": 18,
+        "align": "left",
+        "color": "#A6A6C9"
+      },
+      "art": [
+        {
+          "type": "rect",
+          "x": 85.50021375053439,
+          "y": 9.333333333333332,
+          "w": 2.550006375015938,
+          "h": 4.533333333333333,
+          "color": "#FF6B6B"
+        },
+        {
+          "type": "rect",
+          "x": 88.65022162555407,
+          "y": 9.333333333333332,
+          "w": 2.550006375015938,
+          "h": 4.533333333333333,
+          "color": "#FFD93D"
+        },
+        {
+          "type": "rect",
+          "x": 91.80022950057376,
+          "y": 9.333333333333332,
+          "w": 2.550006375015938,
+          "h": 4.533333333333333,
+          "color": "#FF6B6B"
+        },
+        {
+          "type": "rect",
+          "x": 85.50021375053439,
+          "y": 14.933333333333335,
+          "w": 2.550006375015938,
+          "h": 4.533333333333333,
+          "color": "#FFD93D"
+        },
+        {
+          "type": "rect",
+          "x": 88.65022162555407,
+          "y": 14.933333333333335,
+          "w": 2.550006375015938,
+          "h": 4.533333333333333,
+          "color": "#FF6B6B"
+        },
+        {
+          "type": "rect",
+          "x": 91.80022950057376,
+          "y": 14.933333333333335,
+          "w": 2.550006375015938,
+          "h": 4.533333333333333,
+          "color": "#FFD93D"
+        },
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 27.333333333333332,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#FF6B6B"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-007",
+    "preferredVisual": "cards"
+  },
+  "SF-011": {
+    "name": "像素与美术作品集",
+    "style": "杂志编辑",
+    "use": "作品集",
+    "industry": "设计",
+    "color": "浅色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/03-portfolio-pixel-art-portfolio/03__editorial.pptx",
+    "pages": 19,
+    "bg": "#FAF6F0",
+    "ink": "#1C1B19",
+    "accent": "#B23A2E",
+    "tint": "#FAF6F0",
+    "cover": "#FAF6F0",
+    "coverInk": "#1C1B19",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [6.0, 2.5, 6.6, 2.0],
+        "size": 36,
+        "align": "left",
+        "color": "#1C1B19"
+      },
+      "body": {
+        "box": [6.0, 4.6, 6.4, 0.7],
+        "size": 17,
+        "align": "left",
+        "color": "#7A756C"
+      },
+      "art": [
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 6.933333333333333,
+          "w": 18.0000450001125,
+          "h": 0.26666666666666666,
+          "color": "#B23A2E"
+        },
+        {
+          "type": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 40.50010125025313,
+          "h": 100.0,
+          "color": "#B23A2E"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-011",
+    "preferredVisual": "cards"
+  },
+  "SF-016": {
+    "name": "社团活动策划",
+    "style": "孟菲斯活力",
+    "use": "活动策划",
+    "industry": "社群",
+    "color": "多彩",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/04-club-event-club-event-planning/04__memphis.pptx",
+    "pages": 19,
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "accent": "#FF4D6D",
+    "tint": "#FFFFFF",
+    "cover": "#FFFFFF",
+    "coverInk": "#111111",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [1.2, 2.6, 10.9, 1.6],
+        "size": 46,
+        "align": "center",
+        "color": "#111111"
+      },
+      "body": {
+        "box": [1.2, 4.5, 10.9, 0.6],
+        "size": 18,
+        "align": "center",
+        "color": "#6E6E6E"
+      },
+      "art": [
+        {
+          "type": "ellipse",
+          "x": 78.00019500048751,
+          "y": -13.333333333333334,
+          "w": 24.000060000150004,
+          "h": 42.66666666666667,
+          "color": "#FF4D6D"
+        },
+        {
+          "type": "ellipse",
+          "x": 89.25022312555781,
+          "y": 20.0,
+          "w": 15.75003937509844,
+          "h": 28.000000000000004,
+          "color": "#FFB703"
+        },
+        {
+          "type": "rect",
+          "x": 77.25019312548282,
+          "y": 42.66666666666667,
+          "w": 11.250028125070314,
+          "h": 20.0,
+          "color": "#2EC4B6"
+        },
+        {
+          "type": "rect",
+          "x": 46.623866559666396,
+          "y": 56.666666666666664,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#FF4D6D"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-016",
+    "preferredVisual": "timeline"
+  },
+  "SF-022": {
+    "name": "项目汇报与复盘",
+    "style": "数学网格功能主义",
+    "use": "团队汇报",
+    "industry": "通用",
+    "color": "浅色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/05-project-report-project-report-retrospective/05__brockmann.pptx",
+    "pages": 19,
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "accent": "#E2231A",
+    "tint": "#FFFFFF",
+    "cover": "#FFFFFF",
+    "coverInk": "#111111",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [6.0, 2.5, 6.6, 2.0],
+        "size": 36,
+        "align": "left",
+        "color": "#111111"
+      },
+      "body": {
+        "box": [6.0, 4.6, 6.4, 0.7],
+        "size": 17,
+        "align": "left",
+        "color": "#6B6B6B"
+      },
+      "art": [
+        {
+          "type": "rect",
+          "x": 7.500018750046876,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 15.000037500093752,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 22.500056250140627,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 30.000075000187504,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 37.50009375023438,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 45.000112500281254,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 52.50013125032813,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 60.00015000037501,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 67.50016875042188,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 75.00018750046875,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 82.50020625051563,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 90.00022500056251,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#D8D8D4"
+        },
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 0.0,
+          "w": 0.3750009375023438,
+          "h": 100.0,
+          "color": "#E2231A"
+        },
+        {
+          "type": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 40.50010125025313,
+          "h": 100.0,
+          "color": "#E2231A"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-022",
+    "preferredVisual": "cards"
+  },
+  "SF-036": {
+    "name": "求职简历与自我介绍",
+    "style": "轻奢金黑",
+    "use": "作品集",
+    "industry": "职业",
+    "color": "深色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/07-resume-resume-self-intro/07__luxury.pptx",
+    "pages": 19,
+    "bg": "#14120F",
+    "ink": "#F5EFE3",
+    "accent": "#C9A227",
+    "tint": "#14120F",
+    "cover": "#14120F",
+    "coverInk": "#F5EFE3",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [0.9, 2.4, 10.6, 1.6],
+        "size": 44,
+        "align": "left",
+        "color": "#F5EFE3"
+      },
+      "body": {
+        "box": [0.9, 4.15, 10.0, 0.6],
+        "size": 18,
+        "align": "left",
+        "color": "#A79B84"
+      },
+      "art": [
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 6.933333333333333,
+          "w": 18.0000450001125,
+          "h": 0.26666666666666666,
+          "color": "#C9A227"
+        },
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 27.333333333333332,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#C9A227"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-036",
+    "preferredVisual": "cards"
+  },
+  "SF-040": {
+    "name": "活动宣传与推广",
+    "style": "包豪斯三原色",
+    "use": "营销推广",
+    "industry": "活动",
+    "color": "多彩",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/08-promo-event-promo/08__bauhaus.pptx",
+    "pages": 19,
+    "bg": "#F4F1EA",
+    "ink": "#111111",
+    "accent": "#E2231A",
+    "tint": "#F4F1EA",
+    "cover": "#F4F1EA",
+    "coverInk": "#111111",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [1.2, 2.6, 10.9, 1.6],
+        "size": 46,
+        "align": "center",
+        "color": "#111111"
+      },
+      "body": {
+        "box": [1.2, 4.5, 10.9, 0.6],
+        "size": 18,
+        "align": "center",
+        "color": "#6B6B6B"
+      },
+      "art": [
+        {
+          "type": "ellipse",
+          "x": 78.00019500048751,
+          "y": -13.333333333333334,
+          "w": 24.000060000150004,
+          "h": 42.66666666666667,
+          "color": "#E2231A"
+        },
+        {
+          "type": "ellipse",
+          "x": 89.25022312555781,
+          "y": 20.0,
+          "w": 15.75003937509844,
+          "h": 28.000000000000004,
+          "color": "#F5C518"
+        },
+        {
+          "type": "rect",
+          "x": 77.25019312548282,
+          "y": 42.66666666666667,
+          "w": 11.250028125070314,
+          "h": 20.0,
+          "color": "#1F49C4"
+        },
+        {
+          "type": "rect",
+          "x": 46.623866559666396,
+          "y": 56.666666666666664,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#E2231A"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-040",
+    "preferredVisual": "cards"
+  },
+  "SF-043": {
+    "name": "数据看板与指标",
+    "style": "商务蓝调",
+    "use": "数据分析",
+    "industry": "商业",
+    "color": "深色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/09-dashboard-data-dashboard/09__corporate.pptx",
+    "pages": 19,
+    "bg": "#FFFFFF",
+    "ink": "#10233F",
+    "accent": "#1E5FBF",
+    "tint": "#FFFFFF",
+    "cover": "#FFFFFF",
+    "coverInk": "#10233F",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [6.0, 2.5, 6.6, 2.0],
+        "size": 36,
+        "align": "left",
+        "color": "#10233F"
+      },
+      "body": {
+        "box": [6.0, 4.6, 6.4, 0.7],
+        "size": 17,
+        "align": "left",
+        "color": "#5B6B82"
+      },
+      "art": [
+        {
+          "type": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 99.997749994375,
+          "h": 2.1333333333333333,
+          "color": "#1E5FBF"
+        },
+        {
+          "type": "rect",
+          "x": 0.0,
+          "y": 2.1333333333333333,
+          "w": 99.997749994375,
+          "h": 0.8,
+          "color": "#C9A227"
+        },
+        {
+          "type": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 40.50010125025313,
+          "h": 100.0,
+          "color": "#1E5FBF"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-043",
+    "preferredVisual": "cards"
+  },
+  "SF-054": {
+    "name": "产品发布与介绍",
+    "style": "玻璃拟态",
+    "use": "产品发布",
+    "industry": "科技",
+    "color": "浅色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/11-product-launch-product-launch/11__glass.pptx",
+    "pages": 19,
+    "bg": "#101826",
+    "ink": "#F2F6FF",
+    "accent": "#7CC4FF",
+    "tint": "#101826",
+    "cover": "#101826",
+    "coverInk": "#F2F6FF",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [0.9, 2.4, 10.6, 1.6],
+        "size": 44,
+        "align": "left",
+        "color": "#F2F6FF"
+      },
+      "body": {
+        "box": [0.9, 4.15, 10.0, 0.6],
+        "size": 18,
+        "align": "left",
+        "color": "#9FB2D0"
+      },
+      "art": [
+        {
+          "type": "ellipse",
+          "x": 67.50016875042188,
+          "y": -18.666666666666664,
+          "w": 45.000112500281254,
+          "h": 80.0,
+          "color": "#7CC4FF"
+        },
+        {
+          "type": "ellipse",
+          "x": 61.50015375038437,
+          "y": 34.66666666666667,
+          "w": 54.0001350003375,
+          "h": 96.00000000000001,
+          "color": "#A78BFA"
+        },
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 27.333333333333332,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#7CC4FF"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-054",
+    "preferredVisual": "cards"
+  },
+  "SF-061": {
+    "name": "读书会与共读分享",
+    "style": "报纸排版",
+    "use": "教学",
+    "industry": "文化",
+    "color": "暖色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/12-reading-club-reading-club/12__newspaper.pptx",
+    "pages": 19,
+    "bg": "#FBF9F4",
+    "ink": "#16130E",
+    "accent": "#8C1D18",
+    "tint": "#FBF9F4",
+    "cover": "#FBF9F4",
+    "coverInk": "#16130E",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [0.9, 2.4, 10.6, 1.6],
+        "size": 44,
+        "align": "left",
+        "color": "#16130E"
+      },
+      "body": {
+        "box": [0.9, 4.15, 10.0, 0.6],
+        "size": 18,
+        "align": "left",
+        "color": "#6E675B"
+      },
+      "art": [
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 6.933333333333333,
+          "w": 18.0000450001125,
+          "h": 0.26666666666666666,
+          "color": "#8C1D18"
+        },
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 27.333333333333332,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#8C1D18"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-061",
+    "preferredVisual": "cards"
+  },
+  "SF-071": {
+    "name": "比赛答辩与路演",
+    "style": "渐变流体",
+    "use": "创意提案",
+    "industry": "通用",
+    "color": "多彩",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/14-contest-defense-contest-defense/14__gradient.pptx",
+    "pages": 19,
+    "bg": "#141A2E",
+    "ink": "#EEF2FF",
+    "accent": "#6C8CFF",
+    "tint": "#141A2E",
+    "cover": "#141A2E",
+    "coverInk": "#EEF2FF",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [1.2, 2.6, 10.9, 1.6],
+        "size": 46,
+        "align": "center",
+        "color": "#EEF2FF"
+      },
+      "body": {
+        "box": [1.2, 4.5, 10.9, 0.6],
+        "size": 18,
+        "align": "center",
+        "color": "#9AA7CC"
+      },
+      "art": [
+        {
+          "type": "ellipse",
+          "x": 67.50016875042188,
+          "y": -18.666666666666664,
+          "w": 45.000112500281254,
+          "h": 80.0,
+          "color": "#6C8CFF"
+        },
+        {
+          "type": "ellipse",
+          "x": 61.50015375038437,
+          "y": 34.66666666666667,
+          "w": 54.0001350003375,
+          "h": 96.00000000000001,
+          "color": "#FF8FB1"
+        },
+        {
+          "type": "rect",
+          "x": 46.623866559666396,
+          "y": 56.666666666666664,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#6C8CFF"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-071",
+    "preferredVisual": "cards"
+  },
+  "SF-089": {
+    "name": "年度总结与规划",
+    "style": "单色印刷极简",
+    "use": "团队汇报",
+    "industry": "商业",
+    "color": "浅色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/17-annual-review-annual-review/17__monochrome.pptx",
+    "pages": 19,
+    "bg": "#FFFFFF",
+    "ink": "#0A0A0A",
+    "accent": "#0A0A0A",
+    "tint": "#FFFFFF",
+    "cover": "#FFFFFF",
+    "coverInk": "#0A0A0A",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [1.2, 2.6, 10.9, 1.6],
+        "size": 46,
+        "align": "center",
+        "color": "#0A0A0A"
+      },
+      "body": {
+        "box": [1.2, 4.5, 10.9, 0.6],
+        "size": 18,
+        "align": "center",
+        "color": "#8C8C8C"
+      },
+      "art": [
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 6.933333333333333,
+          "w": 18.0000450001125,
+          "h": 0.26666666666666666,
+          "color": "#0A0A0A"
+        },
+        {
+          "type": "rect",
+          "x": 46.623866559666396,
+          "y": 56.666666666666664,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#0A0A0A"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-089",
+    "preferredVisual": "cards"
+  },
+  "SF-096": {
+    "name": "用户调研与访谈",
+    "style": "柔和科技图表",
+    "use": "数据分析",
+    "industry": "设计",
+    "color": "浅色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/19-user-research-user-research/19__takram.pptx",
+    "pages": 19,
+    "bg": "#F5F3EF",
+    "ink": "#2B2B2B",
+    "accent": "#3FA88C",
+    "tint": "#F5F3EF",
+    "cover": "#F5F3EF",
+    "coverInk": "#2B2B2B",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [6.0, 2.5, 6.6, 2.0],
+        "size": 36,
+        "align": "left",
+        "color": "#2B2B2B"
+      },
+      "body": {
+        "box": [6.0, 4.6, 6.4, 0.7],
+        "size": 17,
+        "align": "left",
+        "color": "#9A9A93"
+      },
+      "art": [
+        {
+          "type": "ellipse",
+          "x": 70.50017625044063,
+          "y": -21.333333333333336,
+          "w": 45.000112500281254,
+          "h": 80.0,
+          "color": "#3FA88C"
+        },
+        {
+          "type": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 40.50010125025313,
+          "h": 100.0,
+          "color": "#3FA88C"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-096",
+    "preferredVisual": "cards"
+  },
+  "SF-108": {
+    "name": "预算与财务计划",
+    "style": "等距信息图",
+    "use": "数据分析",
+    "industry": "金融",
+    "color": "浅色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/21-budget-plan-budget-finance/21__isometric.pptx",
+    "pages": 19,
+    "bg": "#F2F5F3",
+    "ink": "#1E2A26",
+    "accent": "#1FA97A",
+    "tint": "#F2F5F3",
+    "cover": "#F2F5F3",
+    "coverInk": "#1E2A26",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [1.2, 2.6, 10.9, 1.6],
+        "size": 46,
+        "align": "center",
+        "color": "#1E2A26"
+      },
+      "body": {
+        "box": [1.2, 4.5, 10.9, 0.6],
+        "size": 18,
+        "align": "center",
+        "color": "#7F8C87"
+      },
+      "art": [
+        {
+          "type": "ellipse",
+          "x": 70.50017625044063,
+          "y": -21.333333333333336,
+          "w": 45.000112500281254,
+          "h": 80.0,
+          "color": "#1FA97A"
+        },
+        {
+          "type": "rect",
+          "x": 46.623866559666396,
+          "y": 56.666666666666664,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#1FA97A"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-108",
+    "preferredVisual": "cards"
+  },
+  "SF-114": {
+    "name": "旅行与行程计划",
+    "style": "孔版双色",
+    "use": "活动策划",
+    "industry": "旅行",
+    "color": "暖色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/22-travel-plan-travel-plan/22__risograph.pptx",
+    "pages": 19,
+    "bg": "#F7F3EC",
+    "ink": "#20242C",
+    "accent": "#FF4A5E",
+    "tint": "#F7F3EC",
+    "cover": "#F7F3EC",
+    "coverInk": "#20242C",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [6.0, 2.5, 6.6, 2.0],
+        "size": 36,
+        "align": "left",
+        "color": "#20242C"
+      },
+      "body": {
+        "box": [6.0, 4.6, 6.4, 0.7],
+        "size": 17,
+        "align": "left",
+        "color": "#7C7A72"
+      },
+      "art": [
+        {
+          "type": "ellipse",
+          "x": 78.00019500048751,
+          "y": -13.333333333333334,
+          "w": 24.000060000150004,
+          "h": 42.66666666666667,
+          "color": "#FF4A5E"
+        },
+        {
+          "type": "ellipse",
+          "x": 89.25022312555781,
+          "y": 20.0,
+          "w": 15.75003937509844,
+          "h": 28.000000000000004,
+          "color": "#FFC93C"
+        },
+        {
+          "type": "rect",
+          "x": 77.25019312548282,
+          "y": 42.66666666666667,
+          "w": 11.250028125070314,
+          "h": 20.0,
+          "color": "#2A6BE2"
+        },
+        {
+          "type": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 40.50010125025313,
+          "h": 100.0,
+          "color": "#FF4A5E"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-114",
+    "preferredVisual": "timeline"
+  },
+  "SF-122": {
+    "name": "技术架构评审",
+    "style": "工程蓝图",
+    "use": "技术方案",
+    "industry": "工程",
+    "color": "深色",
+    "source": "https://github.com/fanquanpp/slide-forge/blob/4d6bf3ea06e883ffb4956148b82c633310d8e02e/templates/24-tech-review-tech-architecture-review/24__blueprint.pptx",
+    "pages": 19,
+    "bg": "#0E2A47",
+    "ink": "#EAF3FF",
+    "accent": "#6FD3FF",
+    "tint": "#0E2A47",
+    "cover": "#0E2A47",
+    "coverInk": "#EAF3FF",
+    "motif": "editorial",
+    "coverLayout": {
+      "title": {
+        "box": [0.9, 2.4, 10.6, 1.6],
+        "size": 44,
+        "align": "left",
+        "color": "#EAF3FF"
+      },
+      "body": {
+        "box": [0.9, 4.15, 10.0, 0.6],
+        "size": 18,
+        "align": "left",
+        "color": "#8FB3D9"
+      },
+      "art": [
+        {
+          "type": "rect",
+          "x": 7.500018750046876,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 15.000037500093752,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 22.500056250140627,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 30.000075000187504,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 37.50009375023438,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 45.000112500281254,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 52.50013125032813,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 60.00015000037501,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 67.50016875042188,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 75.00018750046875,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 82.50020625051563,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 90.00022500056251,
+          "y": 0.0,
+          "w": 0.04500011250028125,
+          "h": 100.0,
+          "color": "#1E4470"
+        },
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 0.0,
+          "w": 0.3750009375023438,
+          "h": 100.0,
+          "color": "#6FD3FF"
+        },
+        {
+          "type": "rect",
+          "x": 6.750016875042188,
+          "y": 27.333333333333332,
+          "w": 6.750016875042188,
+          "h": 1.3333333333333335,
+          "color": "#6FD3FF"
+        }
+      ]
+    },
+    "contentArt": [],
+    "origin": "SlideForge",
+    "asset": "catalog/SF-122",
+    "preferredVisual": "cards"
+  }
+}

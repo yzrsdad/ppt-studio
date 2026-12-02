@@ -1,0 +1,6 @@
+node_modules/
+.anna/
+.anna-app/
+tests/output/
+__pycache__/
+.venv/

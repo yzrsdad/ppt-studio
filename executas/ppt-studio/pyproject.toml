@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-dev-ppt-studio"
+version = "0.1.0"
+description = "Executa for the ppt-studio Anna App"
+requires-python = ">=3.10"
+
+[project.scripts]
+"tool-dev-ppt-studio" = "ppt_studio_plugin:main"
+
+[tool.setuptools]
+py-modules = ["ppt_studio_plugin"]

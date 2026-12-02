@@ -1,0 +1,8 @@
+{
+  "slug": "ppt-studio",
+  "version": "0.1.0",
+  "name": "Slide Studio 演示工作室",
+  "tagline": "从一段话开始，边生成边编辑演示文稿",
+  "description": "自由生成或选用模板，逐页编辑，使用 AI 修改选区，导出可编辑的 PowerPoint 和讲稿。",
+  "category": "productivity"
+}
